@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd98e5b15b92fe648a5b5531972d3bab, type: 3}
+  m_Name: M_Ouchie
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: Ouchie
+  <Icon>k__BackingField: {fileID: 6766118796701390678, guid: 05c36890be088704da339d14a151f6b2, type: 3}
+  <Price>k__BackingField: 100
+  <RecyclePrice>k__BackingField: 75
+  <Prefab>k__BackingField: {fileID: 5817185727962730128, guid: 7bfa9a94517dbdb48a09086bbe138e0a, type: 3}
+  <Rarity>k__BackingField: 0
+  <bulletPrefab>k__BackingField: {fileID: 0}
+  <AnimatorOverride>k__BackingField: {fileID: 22100000, guid: eae31532219e1294eb07e41d1ad439dc, type: 2}
+  <AttackSound>k__BackingField: {fileID: 8300000, guid: eccbb0eb94e0cab4aaab5c4930cf469c, type: 3}
+  attack: 15
+  attackSpeed: 2
+  criticalChance: 5
+  criticalPercent: 2
+  range: 3.5

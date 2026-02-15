@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd98e5b15b92fe648a5b5531972d3bab, type: 3}
+  m_Name: R_Cotton Candy Gun
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: Cotton Candy Blaster
+  <Icon>k__BackingField: {fileID: 21300000, guid: 84f07b27a38eda042b5858622cbeaf52, type: 3}
+  <Price>k__BackingField: 100
+  <RecyclePrice>k__BackingField: 75
+  <Prefab>k__BackingField: {fileID: 4692953493627002233, guid: 2a318f0b3f68b284f8574a7f218d315a, type: 3}
+  <Rarity>k__BackingField: 0
+  <bulletPrefab>k__BackingField: {fileID: 5967064358913017978, guid: c05c813a888d31a4d947e62782587c5d, type: 3}
+  <AnimatorOverride>k__BackingField: {fileID: 0}
+  <AttackSound>k__BackingField: {fileID: 0}
+  attack: 5
+  attackSpeed: 5
+  criticalChance: 3
+  criticalPercent: 3
+  range: 6
